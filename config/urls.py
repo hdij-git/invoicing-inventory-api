@@ -16,9 +16,28 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path,include
+from django.http import HttpResponse
 
+
+
+
+def home(request):
+    return HttpResponse("""
+        <h1>Invoicing & Inventory API</h1>
+        <p>...</p>
+        <ul>
+            <li><a href="/admin/">Admin panel</a></li>
+            <li><a href="/api/products/">Products API</a></li>
+        </ul>
+    """)
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('api/',include('shop.urls'))
+    path('api/',include('shop.urls')),
+    path('', home),
+
 ]
+
+
+
+
