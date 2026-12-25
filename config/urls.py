@@ -23,7 +23,7 @@ from django.http import HttpResponse
 
 def home(request):
     return HttpResponse("""
-        <h1>Invoicing & Inventory API</h1>
+        <h1>Online StockBill</h1>
         <p>...</p>
         <ul>
             <li><a href="/admin/">Admin panel</a></li>
